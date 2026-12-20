@@ -8,7 +8,6 @@ ip,hostname
 101.99.89.193,server1.kamon.la
 101.99.89.67,server1.kamon.la
 101.99.89.97,server1.kamon.la
-103.112.185.112,N/A
 103.142.150.130,N/A
 103.142.150.150,N/A
 103.153.176.220,103-153-176-220.as131657.net
@@ -71,7 +70,6 @@ ip,hostname
 108.35.85.144,pool-108-35-85-144.nwrknj.fios.verizon.net
 108.36.218.213,pool-108-36-218-213.phlapa.fios.verizon.net
 108.5.156.154,pool-108-5-156-154.nwrknj.fios.verizon.net
-108.5.186.75,pool-108-5-186-75.nwrknj.fios.verizon.net
 108.52.53.18,pool-108-52-53-18.phlapa.fios.verizon.net
 108.56.221.237,pool-108-56-221-237.washdc.fios.verizon.net
 108.60.58.12,N/A
@@ -111,7 +109,6 @@ ip,hostname
 111.90.145.133,server1.kamon.la
 111.90.158.82,server1.kamon.la
 112.117.110.65,65.110.117.112.broad.km.yn.dynamic.163data.com.cn
-112.120.244.148,n112120244148.netvigator.com
 112.120.47.11,n11212047011.netvigator.com
 112.169.115.48,N/A
 112.170.31.239,N/A
@@ -139,6 +136,7 @@ ip,hostname
 115.59.173.201,hn.kd.ny.adsl
 115.75.247.218,N/A
 116.103.105.69,N/A
+116.121.155.204,kvm-867f.tail0072a.ts.net
 116.230.75.10,code.intexinsi.com
 116.231.168.52,N/A
 116.232.115.118,N/A
@@ -164,7 +162,6 @@ ip,hostname
 119.114.154.206,N/A
 119.162.99.80,N/A
 119.163.19.23,N/A
-119.186.253.156,N/A
 119.193.0.179,N/A
 119.195.96.165,N/A
 119.199.232.47,N/A
@@ -188,14 +185,15 @@ ip,hostname
 121.162.204.190,N/A
 121.162.215.7,N/A
 121.173.240.140,N/A
-121.175.51.4,N/A
 121.180.188.75,N/A
 121.181.13.194,N/A
 121.182.149.39,N/A
 121.191.38.253,N/A
+121.229.253.8,N/A
 122.168.120.166,abts-mp-static-166.120.168.122.airtelbroadband.in
 122.193.22.118,N/A
 122.226.124.94,N/A
+122.231.126.9,N/A
 122.34.135.26,N/A
 122.35.209.85,N/A
 1.226.81.254,N/A
@@ -294,6 +292,7 @@ ip,hostname
 140.112.152.155,pc152-155.projoffice.ntu.edu.tw
 14.0.200.58,14-0-200-058.static.pccw-hkt.com
 141.133.192.28,N/A
+14.116.184.108,N/A
 141.2.163.40,pikvm.fb01.uni-frankfurt.de
 141.224.222.60,host-vj.lies-w1d1-d.v4.dfn.nl
 14.153.225.144,ai.astrgo.top
@@ -312,7 +311,6 @@ ip,hostname
 142.198.186.88,bras-base-oshwon9537w-grc-23-142-198-186-88.dsl.bell.ca
 142.198.232.64,bras-base-toroon4859w-grc-36-142-198-232-64.dsl.bell.ca
 14.22.113.179,N/A
-142.249.144.65,N/A
 142.255.20.153,syn-142-255-020-153.res.spectrum.com
 142.67.73.193,host-142-67-73-193.public.eastlink.ca
 142.93.135.113,N/A
@@ -327,7 +325,6 @@ ip,hostname
 144.31.46.254,N/A
 144.6.118.107,N/A
 144.6.122.144,N/A
-144.64.186.147,bl23-186-147.dsl.telepac.pt
 14.48.152.103,N/A
 144.86.18.66,N/A
 144.86.29.188,N/A
@@ -359,6 +356,7 @@ ip,hostname
 149.33.35.216,N/A
 149.50.251.254,hosted-by.veganet.com.tr
 149.86.76.66,N/A
+150.203.138.174,N/A
 151.12.169.140,N/A
 151.236.192.118,N/A
 151.242.127.121,N/A
@@ -426,6 +424,7 @@ ip,hostname
 168.122.158.193,dhcp-resnet-168-122-158-193.bu.edu
 168.220.117.133,168.220.117.133.bigleaf.net;kvm.computercrews.com
 168.222.254.142,N/A
+168.70.116.186,n168070116186.imsbiz.com
 169.197.143.190,190-143-197-169.clients.gthost.com
 169.210.11.170,N/A
 169.211.221.14,N/A
@@ -449,7 +448,6 @@ ip,hostname
 173.21.208.242,173-21-208-242.client.mchsi.com
 173.230.99.232,host-99-232.ilcucca.champaign.il.us.clients.pavlovmedia.net
 173.231.206.16,vps83724.inmotionhosting.com
-173.238.139.75,d173-238-139-75.home4.cgocable.net
 173.35.13.50,pool-173-35-13-50.cpe.net.cable.rogers.com
 173.49.125.13,pool-173-49-125-13.phlapa.fios.verizon.net
 173.63.196.90,pool-173-63-196-90.nwrknj.fios.verizon.net
@@ -474,7 +472,6 @@ ip,hostname
 175.18.116.46,46.116.18.175.adsl-pool.jlccptt.net.cn
 175.192.53.248,N/A
 175.207.168.93,N/A
-175.212.45.240,N/A
 176.133.29.73,plh29-h01-176-133-29-73.dsl.sta.abo.bbox.fr;176-133-29-73.abo.bbox.fr
 176.143.207.2,176-143-207-2.abo.bbox.fr;176.143-207-2.abo.bbox.fr
 176.145.208.160,N/A
@@ -539,6 +536,7 @@ ip,hostname
 180.66.71.252,N/A
 180.67.255.80,N/A
 180.69.148.119,N/A
+180.69.41.52,N/A
 181.57.229.78,static-ip-1815722978.cable.net.co
 182.253.168.170,N/A
 182.253.168.243,N/A
@@ -547,8 +545,8 @@ ip,hostname
 182.31.197.24,N/A
 18.25.22.206,dhcp-pool-18-25-22-206.mit.edu
 18.25.27.57,dhcp-pool-18-25-27-057.mit.edu
-18.25.29.194,dhcp-pool-18-25-29-194.mit.edu
 182.96.4.142,N/A
+182.96.5.190,N/A
 183.103.220.104,N/A
 183.105.163.38,N/A
 183.107.29.162,N/A
@@ -565,6 +563,7 @@ ip,hostname
 183.7.150.194,N/A
 183.80.229.117,N/A
 183.80.9.55,N/A
+183.99.180.118,N/A
 183.99.180.121,N/A
 184.146.136.205,bras-base-kgtnon080bw-grc-18-184-146-136-205.dsl.bell.ca
 184.146.136.29,bras-base-kgtnon080bw-grc-18-184-146-136-29.dsl.bell.ca
@@ -601,7 +600,6 @@ ip,hostname
 185.96.183.149,N/A
 186.120.198.229,N/A
 187.121.137.97,r609-iratinzinho.ibys.com.br
-187.204.109.40,dsl-40-109-204-187-dynamic.prod-infinitum.com.mx
 187.204.172.124,dsl-124-172-204-187-dynamic.prod-infinitum.com.mx
 187.250.255.135,187.250.255.135.dsl.dyn.telnor.net
 188.154.202.9,xdsl-188-154-202-9.adslplus.ch
@@ -672,13 +670,11 @@ ip,hostname
 195.168.31.34,lenovolab.eu
 195.168.31.36,lenovolab.eu
 195.181.211.198,198.211.forpsi.net;majestic420.pl;www.majestic420.pl
-195.20.114.129,195.20.114.129.inalan.gr
 195.211.102.195,ipkvm19.datacheap.ru
 195.211.102.251,ipkvm18.datacheap.ru
 195.211.102.51,ipkvm15.datacheap.ru
 195.224.68.49,N/A
 195.251.111.118,psycho-107.ionio.gr;pikvm.literate-performance.org
-196.30.114.142,webmail.treverton.co.za
 197.51.21.172,N/A
 198.144.163.3,ipc690a303.ap.nuro.jp
 198.55.49.169,198-55-49-169.static.nuday.net
@@ -760,7 +756,6 @@ ip,hostname
 211.220.132.187,N/A
 211.228.51.126,N/A
 211.24.49.100,cgw-211-24-49-100.bbrtl.time.net.my
-211.246.182.179,N/A
 211.252.169.239,N/A
 211.253.7.252,N/A
 211.46.231.213,N/A
@@ -804,7 +799,6 @@ ip,hostname
 216.106.181.141,141-181-106-216.clients.gthost.com
 216.110.119.11,securemustique.com
 216.110.119.58,securemustique.com
-216.110.119.86,N/A
 216.116.68.100,N/A
 216.151.7.122,216.151.7.122.fasternetwork.com
 216.152.152.221,221-152-152-216.clients.gthost.com
@@ -858,11 +852,11 @@ ip,hostname
 221.151.143.142,N/A
 221.158.208.48,N/A
 221.160.135.226,kvm.rhkr8521.com
+221.161.74.27,N/A
 221.162.46.22,N/A
 221.163.66.149,N/A
 221.212.212.188,N/A
 221.212.219.132,N/A
-221.216.143.120,N/A
 221.255.161.54,glkvm.taila31134.ts.net;221x255x161x54.ap221.ftth.ucom.ne.jp
 222.106.25.114,N/A
 222.106.83.162,N/A
@@ -886,7 +880,6 @@ ip,hostname
 223.242.9.134,N/A
 223.25.69.36,223-25-69-36.myrepublic.com.sg
 223.72.27.64,N/A
-2.26.140.103,hostmaster.datahost.net.tr
 23.150.248.245,245-248-150-23.clients.gthost.com
 23.151.96.2,N/A
 23.17.207.128,d-23-17-207-128.ab.hsia.telus.net
@@ -936,6 +929,7 @@ ip,hostname
 31.184.213.76,N/A
 31.184.216.103,N/A
 31.184.216.178,N/A
+31.184.216.231,N/A
 31.184.216.232,N/A
 31.184.216.235,N/A
 31.184.216.242,N/A
@@ -962,6 +956,7 @@ ip,hostname
 34.79.114.24,24.114.79.34.bc.googleusercontent.com
 36.239.69.178,36-239-69-178.dynamic-ip.hinet.net
 36.239.93.94,36-239-93-94.dynamic-ip.hinet.net
+36.239.97.4,36-239-97-4.dynamic-ip.hinet.net
 37.190.191.198,host-37-190-191-198.dynamic.mm.pl
 37.57.129.60,60.129.57.37.triolan.net
 38.114.120.171,171-120-114-38.clients.gthost.com
@@ -1018,6 +1013,7 @@ ip,hostname
 46.114.131.40,dynamic-046-114-131-040.46.114.pool.telefonica.de
 46.114.133.197,dynamic-046-114-133-197.46.114.pool.telefonica.de
 46.114.134.54,dynamic-046-114-134-054.46.114.pool.telefonica.de
+46.114.17.247,dynamic-046-114-017-247.46.114.pool.telefonica.de
 46.114.28.96,dynamic-046-114-028-096.46.114.pool.telefonica.de
 46.114.29.225,dynamic-046-114-029-225.46.114.pool.telefonica.de
 46.124.109.116,046124109116.public.t-mobile.at
@@ -1032,6 +1028,7 @@ ip,hostname
 46.142.131.52,macmini-kvm.tarpon-ling.ts.net;52-131-142-46.pool.kielnet.net
 46.142.161.51,51-161-142-46.pool.kielnet.net
 46.142.163.225,225-163-142-46.pool.kielnet.net
+46.142.224.131,pikvm-flodata.ddns.net;131-224-142-46.pool.kielnet.net
 46.142.224.139,139-224-142-46.pool.kielnet.net;pikvm-flodata.ddns.net
 46.142.224.186,186-224-142-46.pool.kielnet.net;pikvm-flodata.ddns.net
 46.142.224.237,pikvm-flodata.ddns.net;237-224-142-46.pool.kielnet.net
@@ -1062,16 +1059,15 @@ ip,hostname
 47.16.190.94,ool-2f10be5e.dyn.optonline.net
 47.177.239.38,kvm-frontier.thewilners.com;47-177-239-38.fdr01.rlhl.ca.frontiernet.net
 47.180.83.69,static-47-180-83-69.lsan.ca.frontiernet.net
+47.186.113.93,47-186-113-93.dlls.tx.frontiernet.net
 47.186.222.210,47-186-222-210.fdr01.dntn.tx.ip.frontiernet.net
 47.187.185.18,47-187-185-18.fdr03.plan.tx.ip.frontiernet.net
-47.189.235.70,47-189-235-70.fdr01.bnvl.tx.ip.frontiernet.net
 47.195.71.210,47-195-71-210.fdr01.spbg.fl.frontiernet.net
 47.200.178.98,47-200-178-98.fdr01.tamp.fl.frontiernet.net
 47.204.242.104,47-204-242-104.fdr01.lutz.fl.ip.frontiernet.net
 47.222.44.159,N/A
 47.239.115.107,N/A
 47.252.43.6,N/A
-47.42.74.87,syn-047-042-074-087.res.spectrum.com
 47.49.137.86,syn-047-049-137-086.biz.spectrum.com
 47.7.108.94,syn-047-007-108-094.res.spectrum.com
 47.76.93.211,N/A
@@ -1131,18 +1127,15 @@ ip,hostname
 59.127.219.172,59-127-219-172.hinet-ip.hinet.net
 59.15.72.223,N/A
 59.27.82.102,N/A
-59.27.82.104,N/A
 59.27.82.106,N/A
 59.27.82.107,N/A
 59.27.82.108,N/A
 59.27.82.109,N/A
 59.27.82.110,N/A
-59.27.82.111,N/A
 59.27.82.20,N/A
 5.94.17.88,net-5-94-17-88.cust.vodafonedsl.it
 59.5.180.3,N/A
 59.7.85.157,N/A
-60.223.206.242,242.206.223.60.adsl-pool.sx.cn
 60.250.74.114,60-250-74-114.hinet-ip.hinet.net
 60.250.83.7,60-250-83-7.hinet-ip.hinet.net
 60.251.60.197,60-251-60-197.hinet-ip.hinet.net
@@ -1182,7 +1175,6 @@ ip,hostname
 64.90.12.186,N/A
 64.90.164.2,64.90.164.2.static.nyinternet.net
 64.90.17.236,N/A
-64.98.239.86,N/A
 65.110.43.8,tp2.websitehostingserver.com
 66.103.13.150,66.103.13.150.hwccustomers.com
 66.112.185.148,h66-112-185-148.mcsnet.ca
@@ -1226,7 +1218,7 @@ ip,hostname
 68.69.90.180,68-69-90-180.ip4.gwtc.net
 69.120.96.53,ool-45786035.dyn.optonline.net
 69.14.127.250,kvm.zeusis.homes;d69-14-127-250.fl.wideopenwest.com
-69.164.210.61,69-164-210-61.ip.linodeusercontent.com
+69.164.210.61,webapps.cee1.org;69-164-210-61.ip.linodeusercontent.com
 69.165.213.154,69-165-213-154.cable.teksavvy.com
 69.244.172.216,N/A
 69.248.167.72,c-69-248-167-72.hsd1.nj.comcast.net
@@ -1240,7 +1232,6 @@ ip,hostname
 70.39.123.228,customer.sharktech.net
 70.60.57.114,mail.cohencpa.com
 70.61.123.210,syn-070-061-123-210.biz.spectrum.com
-71.0.69.233,fl-71-0-69-233.dhcp.embarqhsd.net
 71.112.153.129,pool-71-112-153-129.pitbpa.fios.verizon.net
 71.126.144.168,static-71-126-144-168.washdc.fios.verizon.net
 71.127.152.135,pool-71-127-152-135.bltmmd.fios.verizon.net
@@ -1312,7 +1303,6 @@ ip,hostname
 76.69.92.190,bras-base-ogvlon2308w-grc-22-76-69-92-190.dsl.bell.ca
 76.85.68.21,syn-076-085-068-021.res.spectrum.com
 76.90.67.106,syn-076-090-067-106.res.spectrum.com
-76.94.228.84,syn-076-094-228-084.res.spectrum.com
 76.98.166.202,c-76-98-166-202.hsd1.pa.comcast.net
 77.106.37.248,N/A
 77.12.5.165,dynamic-077-012-005-165.77.12.pool.telefonica.de
@@ -1348,6 +1338,7 @@ ip,hostname
 79.129.8.103,okf3ry.static.otenet.gr;adapt.gr
 79.152.61.112,112.red-79-152-61.dynamicip.rima-tde.net
 79.197.9.37,p4fc50925.dip0.t-ipconnect.de
+79.225.106.232,p4fe16ae8.dip0.t-ipconnect.de
 79.225.96.115,p4fe16073.dip0.t-ipconnect.de
 79.22.94.194,host-79-22-94-194.retail.telecomitalia.it
 79.237.39.131,vulkanbox.dontexist.com;search.vulkanbox.dontexist.com;uptime.vulkanbox.dontexist.com;portainer.vulkanbox.dontexist.com;grafana.vulkanbox.dontexist.com;airsonic.vulkanbox.dontexist.com;p4fed2783.dip0.t-ipconnect.de;dsm.vulkanbox.dontexist.com;emby.vulkanbox.dontexist.com;seafile.vulkanbox.dontexist.com;mail.vulkanbox.dontexist.com;blog.vulkanbox.dontexist.com;gotify.vulkanbox.dontexist.com;hass.vulkanbox.dontexist.com
@@ -1379,6 +1370,7 @@ ip,hostname
 81.148.56.160,host81-148-56-160.in-addr.btopenworld.com
 81.170.148.177,h-81-170-148-177.a465.priv.bahnhof.se
 81.172.187.59,host-qj.pes-w1d1-a.v4.dfn.nl
+81.172.195.18,host-s.sldn-w1d1-a.v4.dfn.nl
 81.17.96.138,mail.instantsalesleads.com
 81.193.99.110,bl4-99-110.dsl.telepac.pt
 81.252.150.105,auvimail.auvitec.fr
@@ -1396,6 +1388,7 @@ ip,hostname
 82.170.243.66,82-170-243-66.fixed.kpn.net
 82.207.30.195,195-30-207-82.pool.ukrtel.net
 82.207.30.202,202-30-207-82.pool.ukrtel.net
+82.207.30.203,203-30-207-82.pool.ukrtel.net
 82.207.30.206,206-30-207-82.pool.ukrtel.net
 82.212.81.36,N/A
 82.26.68.211,kvm-oob.parisremotehands.fr
@@ -1453,14 +1446,15 @@ ip,hostname
 85.147.218.31,85-147-218-31.cable.dynamic.v4.ziggo.nl
 85.167.23.67,55a71743.bb.online.no
 85.17.116.193,cro4tia.hostdzire.com
+85.216.49.68,ip-085-216-049-068.um25.pools.vodafone-ip.de;pikvm.ctagang.net
 85.242.102.127,bl9-102-127.dsl.telepac.pt
 85.58.121.11,11.pool85-58-121.dynamic.orange.es;pikvm.vnk.com.ua
 85.88.3.154,N/A
 85.92.65.43,10.kvm.uknoc.co.uk
 85.92.65.54,as29550.net
 85.93.42.67,mail.zveronline.ru
+86.126.167.88,86-126-167-88.rdsnet.ro
 86.127.10.152,static-86-127-10-152.rdsnet.ro
-86.127.5.226,static-86-127-5-226.rdsnet.ro
 86.131.20.40,instantcon.sytes.net;host86-131-20-40.range86-131.btcentralplus.com
 86.184.182.118,host86-184-182-118.range86-184.btcentralplus.com
 86.195.58.76,lfbn-idf1-1-339-76.w86-195.abo.wanadoo.fr
@@ -1483,6 +1477,7 @@ ip,hostname
 87.70.151.230,N/A
 87.79.76.246,xtrahome.de;williwerres.de;static-87-79-76-246.netcologne.de;derwerres.de;werresweber.de
 87.97.60.11,87-97-60-11.static.digikabel.hu
+88.151.101.188,w21.wp-expert.hu;kvm2.vhs.dataland.hu
 88.151.101.217,vhq.namtrac.hu;kvm1.vhs.dataland.hu
 88.151.102.35,kvm3.vhs.dataland.hu;ryzen12.vps4you.hu
 88.163.38.65,88-163-38-65.subs.proxad.net
@@ -1517,7 +1512,6 @@ ip,hostname
 90.165.183.76,76.pool90-165-183.dynamic.orange.es
 90.190.200.53,53-200-190-90.dyn.estpak.ee
 90.191.5.106,106-5-191-90.dyn.estpak.ee
-90.249.160.237,ockvmpi.uk
 90.250.251.172,ockvmpi.uk
 90.250.9.252,static-90-250-9-252.vodafonexdsl.co.uk;remote.kineticitservices.co.uk
 90.39.250.217,anancy-258-1-47-217.w90-39.abo.wanadoo.fr;marcohd.ddns.net
@@ -1574,7 +1568,6 @@ ip,hostname
 93.222.73.152,p5dde4998.dip0.t-ipconnect.de
 93.232.238.172,p5de8eeac.dip0.t-ipconnect.de;kvm.tomasteubner.com
 93.240.80.247,p5df050f7.dip0.t-ipconnect.de
-93.245.71.75,p5df5474b.dip0.t-ipconnect.de
 93.25.54.214,214.54.25.93.rev.sfr.net
 93.58.252.25,93-58-252-25.ip161.fastwebnet.it
 93.82.177.40,N/A
@@ -1622,13 +1615,12 @@ ip,hostname
 95.33.119.196,dyndsl-095-033-119-196.ewe-ip-backbone.de;www.bindzus.dyndns.org;bindzus.dyndns.org
 95.33.96.167,bindzus.dyndns.org;www.bindzus.dyndns.org;dyndsl-095-033-096-167.ewe-ip-backbone.de
 95.50.58.92,diofan.sliwaplastic.com
-95.84.162.91,broadband-95-84-162-91.ip.moscow.rt.ru
 96.230.228.70,pool-96-230-228-70.bstnma.fios.verizon.net;masportsbook.mijobar.xyz
 96.232.182.243,pool-96-232-182-243.nycmny.fios.verizon.net
 96.68.140.1,mail.missionpeakco.com
 96.74.183.86,N/A
 96.94.122.125,N/A
-97.113.63.207,97-113-63-207.tukw.qwest.net
+97.113.63.207,pikvm.tail787a9e.ts.net;97-113-63-207.tukw.qwest.net
 97.120.132.39,97-120-132-39.ptld.qwest.net
 97.120.137.192,97-120-137-192.ptld.qwest.net
 97.120.190.140,97-120-190-140.ptld.qwest.net
@@ -1656,7 +1648,6 @@ ip,hostname
 99.245.106.23,pool-99-245-106-23.cpe.net.cable.rogers.com
 99.37.94.248,N/A
 99.38.207.156,adsl-99-38-207-156.dsl.wch2ks.sbcglobal.net
-99.44.160.19,99-44-160-19.lightspeed.stlsmo.sbcglobal.net
 99.47.64.107,99-47-64-107.lightspeed.sntcca.sbcglobal.net
 99.50.141.237,N/A
 99.50.96.184,99-50-96-184.lightspeed.cicril.sbcglobal.net
